@@ -11,8 +11,8 @@ defaultNamespace: sbomscanner
 helm:
   releaseName: sbomscanner
   chart: sbomscanner
-  version: 0.12.0
-  repo:  https://charts.kubewarden.io
+  version: 0.13.0
+  repo:  oci://dp.apps.rancher.io/charts/suse-security-vulnerability-scanner
   values:
     controller:
       replicas: 1

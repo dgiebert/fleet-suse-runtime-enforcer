@@ -11,8 +11,8 @@ defaultNamespace: runtime-enforcer
 helm:
   releaseName: runtime-enforcer
   chart: runtime-enforcer
-  version: 0.1.10
-  repo: https://rancher-sandbox.github.io/runtime-enforcer/
+  version: 0.3.1
+  repo: oci://dp.apps.rancher.io/charts/suse-security-runtime-enforcer
 
 dependsOn:
   - selector:
