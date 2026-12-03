@@ -13,7 +13,10 @@ helm:
   chart: cert-manager-csi-driver
   version: 0.16.1
   repo: oci://dp.apps.rancher.io/charts/cert-manager-csi-driver
-
+  values:
+    global:
+      imagePullSecrets:
+        - name: application-collection
 labels:
   app: cert-manager-csi-driver
 
