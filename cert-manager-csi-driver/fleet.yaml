@@ -11,8 +11,8 @@ namespaceLabels:
 helm:
   releaseName: cert-manager-csi-driver
   chart: cert-manager-csi-driver
-  version: 0.16.0
-  repo: https://charts.jetstack.io
+  version: 0.16.1
+  repo: oci://dp.apps.rancher.io/charts/cert-manager-csi-driver
 
 labels:
   app: cert-manager-csi-driver
