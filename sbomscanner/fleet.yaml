@@ -14,6 +14,9 @@ helm:
   version: 0.13.0
   repo:  oci://dp.apps.rancher.io/charts/suse-security-vulnerability-scanner
   values:
+    global:
+      imagePullSecrets:
+        - name: application-collection
     controller:
       replicas: 1
     storage:
@@ -23,7 +26,9 @@ helm:
           instances: 2
     worker:
       replicas: 1
-
+downstreamResources:
+- kind: Secret
+  name: application-collection
 dependsOn:
   - selector:
       matchLabels:

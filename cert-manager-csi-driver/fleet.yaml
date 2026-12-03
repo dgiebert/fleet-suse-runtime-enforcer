@@ -17,6 +17,11 @@ helm:
     global:
       imagePullSecrets:
         - name: application-collection
+
+downstreamResources:
+- kind: Secret
+  name: application-collection
+
 labels:
   app: cert-manager-csi-driver
 
