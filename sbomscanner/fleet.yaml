@@ -20,7 +20,7 @@ helm:
       replicas: 1
       postgres:
         cnpg:
-          instances: 1
+          instances: 2
     worker:
       replicas: 1
 
